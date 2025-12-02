@@ -1,9 +1,3 @@
-print("Введіть 16 чисел у діапазоні від -10 до 10")
-B = []
-try:
-    for i in range(0, 16):
-        num = int(input(f"Введіть число №{i+1}: "))
-        B.append(num)
-    print(B)
-except ValueError:
-    print("Будь ласка, вводьте лише числові значення.")
+with open("text.txt", "w", encoding='utf-8') as file1:
+    for i in range(1, 10):
+        file1.write("a" * i + "\n")
